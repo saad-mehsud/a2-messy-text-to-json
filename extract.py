@@ -107,9 +107,9 @@ def main() -> None:
                 flush=True,
             )
             messy_text = sys.stdin.read()
-            print("Extraction Started")
             if not messy_text:
                 break
+            print("Extraction Started")
 
             extracted_text = extract(client, messy_text, system_prompt)
             if extracted_text is None:
